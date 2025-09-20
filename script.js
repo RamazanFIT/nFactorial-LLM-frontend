@@ -106,7 +106,7 @@ function sendMessage() {
     };
     
     // Start SSE connection
-    fetch('https://n-factorial-llm-backend.vercel.app/chat/stream', {
+    fetch('https://nfactorial-llm-backend.onrender.com/chat/stream', {
         method: 'POST',
         headers: {
             'Accept': 'application/json',
