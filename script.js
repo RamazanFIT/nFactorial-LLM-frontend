@@ -106,7 +106,7 @@ function sendMessage() {
     };
     
     // Start SSE connection
-    fetch('http://127.0.0.1:8000/chat/stream', {
+    fetch('https://n-factorial-llm-backend.vercel.app/chat/stream', {
         method: 'POST',
         headers: {
             'Accept': 'application/json',
